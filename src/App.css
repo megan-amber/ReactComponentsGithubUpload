@@ -3,7 +3,7 @@
 }
 
 .counter {
-  background-color:  #dbbdb0;
+  background-color:  #efc9ee;
   margin: 20px 180px;
   padding: 20px;
   box-shadow: 0px 0px 10px 5px #888888;
@@ -15,7 +15,7 @@
   padding: 20px;
   box-shadow: 0px 0px 10px 5px #888888;
   border-radius: 10px;
-  background-color:  #b3c2a1;
+  background-color:  #c9efd5;
 }
 
 .text-input input {
@@ -35,7 +35,7 @@
   padding: 20px;
   box-shadow: 0px 0px 10px 5px #888888;
   border-radius: 10px;
-  background-color: #7991b0;
+  background-color: #a4a3e1;
 }
 
 .todo input {
