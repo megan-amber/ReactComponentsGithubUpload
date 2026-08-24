@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ReactComponentsGithubUpload/static/css/main.d04ed06a.css",
+    "main.js": "/ReactComponentsGithubUpload/static/js/main.99029063.js",
+    "static/js/453.2b27c219.chunk.js": "/ReactComponentsGithubUpload/static/js/453.2b27c219.chunk.js",
+    "index.html": "/ReactComponentsGithubUpload/index.html",
+    "main.d04ed06a.css.map": "/ReactComponentsGithubUpload/static/css/main.d04ed06a.css.map",
+    "main.99029063.js.map": "/ReactComponentsGithubUpload/static/js/main.99029063.js.map",
+    "453.2b27c219.chunk.js.map": "/ReactComponentsGithubUpload/static/js/453.2b27c219.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d04ed06a.css",
+    "static/js/main.99029063.js"
+  ]
+}
